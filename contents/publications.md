@@ -1,8 +1,10 @@
+- (29) ..., <strong style="color: purple;">G. Zhao</strong>, ..., S. M. Moosavi (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+
 - (28) Y. Liu, Y. Tan, Z. Liu, Z. Yang, H. Feng, W. Zhang, Z. Deng, K. Peng, R. Timofte, Y. Li, Z. Peng, D. Wen, J. Zheng, R. Liu, Y. Chen, M. Wu, W. Guo, <strong style="color: purple;">G. Zhao*</strong>, Z. Ma, W. Kong, R. Zhang, H. Sun, J. Meng, Q. Lyu, S. Zhang, X. Xi, P. Fu, J. B. Hong, Y. Liu, J. Luan, Y. Li, T. Qian, X. Qi, C. Zhang, B. Poczos, L. E. Li (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
 
 - (27) ..., <strong style="color: purple;">G. Zhao</strong>, X.-Y. Li, ..., X. Duan (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
 
-- (26) Y. Chen, Y. Li, Q. Shen, <strong style="color: purple;">G. Zhao</strong>, X. Tian, L. Huang (<strong style="color: gold;">2026</strong>). LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining. <strong> Under Review. </strong>
+- (26) Y. Chen, Y. Li, Q. Shen, <strong style="color: purple;">G. Zhao</strong>, X. Tian, L. Huang (<strong style="color: gold;">2026</strong>). LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2611.34270)
 
 - (25) Y. Chen, J. Liu, Y. Li, <strong style="color: purple;">G. Zhao</strong>, Z. Wang, C. Chen, X. Tian, L. Huang (<strong style="color: gold;">2026</strong>). A Multi-level Information Integration Framework for Physically Verifiable Fault Diagnosis of Rotating Machinery. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2607.22797)
 
