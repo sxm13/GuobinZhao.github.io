@@ -1,0 +1,39 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[style=ieee,url=false,doi=false,maxbibnames=999,minbibnames=999,sorting=ydnt,dashed=false,defernumbers=true]{biblatex}
+\bibliography{papers}
+
+\def\theme{MidnightBlue}
+
+% More predefined colors can be found in https://en.wikibooks.org/wiki/LaTeX/Colors
+
+\usepackage{simplecv}
+
+\boldname{Guobin}{Zhao}{N.}
+
+\begin{document}
+
+% Heading
+\headinginline{Guobin Zhao}{
+    Email: \email{sxmzhaogb@gmail.com} \\
+    LinkedIn: \linkedin{guobin-zhao-427818256} \\
+    GitHub: \github{sxm13}
+}
+
+% \headingphoto{Guobin Zhao}{
+%     Email: \email{sxmzhaogb@gmail.com} \\
+%     LinkedIn: \linkedin{guobin-zhao-427818256} \\
+%     GitHub: \github{sxm13}
+%  }{20251015.jpg}
+
+\import{sections/}{education.tex}
+\import{sections/}{experience.tex}
+\import{sections/}{publications.tex}
+\import{sections/}{development.tex}
+\import{sections/}{teaching.tex}
+\import{sections/}{skills.tex}
+\import{sections/}{research.tex}
+\import{sections/}{awards.tex}
+
+\end{document}

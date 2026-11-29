@@ -1,0 +1,19 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'main.blg'
+[22] biber:342> INFO - === Wed Nov 11, 2026, 02:47:28
+[27] Biber.pm:421> INFO - Reading 'main.bcf'
+[55] Biber.pm:999> INFO - Using all citekeys in bib section 0
+[60] Biber.pm:4487> INFO - Processing section 0
+[63] Biber.pm:4678> INFO - Looking for bibtex file 'papers.bib' for section 0
+[63] bibtex.pm:1713> INFO - LaTeX decoding ...
+[72] bibtex.pm:1519> INFO - Found BibTeX data source 'papers.bib'
+[191] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[191] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[191] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[191] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[205] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[211] bbl.pm:779> INFO - Output to main.bbl
+[211] Biber.pm:132> WARN - BibTeX subsystem: /var/folders/fc/j1_kh4vn3mg6mnts_spxd7z80000gn/T/biber_tmp_E0SA/4cba211c7098ce6d56874590d4a06a86_6710.utf8, line 4, warning: 20 characters of junk seen at toplevel
+[211] Biber.pm:132> WARN - BibTeX subsystem: /var/folders/fc/j1_kh4vn3mg6mnts_spxd7z80000gn/T/biber_tmp_E0SA/4cba211c7098ce6d56874590d4a06a86_6710.utf8, line 54, warning: 12 characters of junk seen at toplevel
+[211] Biber.pm:132> WARN - BibTeX subsystem: /var/folders/fc/j1_kh4vn3mg6mnts_spxd7z80000gn/T/biber_tmp_E0SA/4cba211c7098ce6d56874590d4a06a86_6710.utf8, line 150, warning: 10 characters of junk seen at toplevel
+[211] Biber.pm:134> INFO - WARNINGS: 3

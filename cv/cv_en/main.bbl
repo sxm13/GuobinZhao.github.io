@@ -1,0 +1,1395 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{ydnt/global//global/global/global}
+    \entry{12a}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
+           family={\dots},
+           familyi={\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=3a6f17602d3ca4c1e135f3fdd8a9522f}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Xiao-Yan},
+           giveni={X\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
+           family={\dots},
+           familyi={\bibinitperiod}}}%
+        {{hash=d08a43e8d0557d0f1c41d00369694872}{%
+           family={Duan},
+           familyi={D\bibinitperiod},
+           given={Xiangfeng},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
+      \strng{fullhash}{dfeaa2b7513d0d6e3ae295700d34a1f2}
+      \strng{fullhashraw}{dfeaa2b7513d0d6e3ae295700d34a1f2}
+      \strng{bibnamehash}{dfeaa2b7513d0d6e3ae295700d34a1f2}
+      \strng{authorbibnamehash}{dfeaa2b7513d0d6e3ae295700d34a1f2}
+      \strng{authornamehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
+      \strng{authorfullhash}{dfeaa2b7513d0d6e3ae295700d34a1f2}
+      \strng{authorfullhashraw}{dfeaa2b7513d0d6e3ae295700d34a1f2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{{MoS2 \dots}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
+    \entry{4c}{article}{}{}
+      \name{author}{10}{}{%
+        {{hash=ff38b98d2dc65002f66d028a85b9d58d}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=caed37e5312ee6b23b46854d6510cfc6}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=cb67bc4d94837f6f91e9be1b8acea870}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=7e2e360827548f3aedfa687c27ddbdc3}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=57545d2c65ec67d28c911c810a6d52f3}{%
+           family={Ju},
+           familyi={J\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=6111a0d7a71115ff2d1a4d91d01c4d2d}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={X.-Y.},
+           giveni={X\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
+           family={{\bfseries G. Zhao*}},
+           familyi={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{285643e98622aae7df83abdb517b753d}
+      \strng{fullhash}{c1754caa91d734f7cdcf135f77c541bd}
+      \strng{fullhashraw}{c1754caa91d734f7cdcf135f77c541bd}
+      \strng{bibnamehash}{c1754caa91d734f7cdcf135f77c541bd}
+      \strng{authorbibnamehash}{c1754caa91d734f7cdcf135f77c541bd}
+      \strng{authornamehash}{285643e98622aae7df83abdb517b753d}
+      \strng{authorfullhash}{c1754caa91d734f7cdcf135f77c541bd}
+      \strng{authorfullhashraw}{c1754caa91d734f7cdcf135f77c541bd}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{An {LLM} agent for end-to-end computational materials discovery}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2608.20434
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2608.20434
+      \endverb
+      \keyw{corresponding}
+    \endentry
+    \entry{8a}{article}{}{}
+      \name{author}{8}{}{%
+        {{hash=ff38b98d2dc65002f66d028a85b9d58d}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=7bb074c37d04e2fb30a473aa12102ae1}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=cc4aadc875d7abdbaf96dfa4a83d8b77}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=01fea9ce6da32048c0096b4f19fc1c50}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=2a2452bd0cc9c48a0178ef0c091f9456}{%
+           family={Tian},
+           familyi={T\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=caed37e5312ee6b23b46854d6510cfc6}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{285643e98622aae7df83abdb517b753d}
+      \strng{fullhash}{2576bb182b4830f13a7dd711b04537db}
+      \strng{fullhashraw}{2576bb182b4830f13a7dd711b04537db}
+      \strng{bibnamehash}{2576bb182b4830f13a7dd711b04537db}
+      \strng{authorbibnamehash}{2576bb182b4830f13a7dd711b04537db}
+      \strng{authornamehash}{285643e98622aae7df83abdb517b753d}
+      \strng{authorfullhash}{2576bb182b4830f13a7dd711b04537db}
+      \strng{authorfullhashraw}{2576bb182b4830f13a7dd711b04537db}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{{A Multi-level Information Integration Framework for Physically Verifiable Fault Diagnosis of Rotating Machinery}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
+    \entry{8b}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=2e8d31b49f9c3afff550a6a19b805a50}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={X.\bibnamedelimi Y.},
+           giveni={X\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \strng{fullhash}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \strng{fullhashraw}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \strng{bibnamehash}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \strng{authorbibnamehash}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \strng{authornamehash}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \strng{authorfullhash}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \strng{authorfullhashraw}{bd2c1a9a4c51dcadcf7fe28cbb2e8be3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under submission}
+      \field{title}{Benchmark of Crystal Descriptors for MOF by Large Language Models}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{first}
+    \endentry
+    \entry{9b}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=899cc23fa11163b4d2ae45dfbd9f3d93}{%
+           family={Liang},
+           familyi={L\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=2e8d31b49f9c3afff550a6a19b805a50}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={X.\bibnamedelimi Y.},
+           giveni={X\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{fullhash}{9071902c3456260a50a2ee0bd9c1d70f}
+      \strng{fullhashraw}{9071902c3456260a50a2ee0bd9c1d70f}
+      \strng{bibnamehash}{9071902c3456260a50a2ee0bd9c1d70f}
+      \strng{authorbibnamehash}{9071902c3456260a50a2ee0bd9c1d70f}
+      \strng{authornamehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{authorfullhash}{9071902c3456260a50a2ee0bd9c1d70f}
+      \strng{authorfullhashraw}{9071902c3456260a50a2ee0bd9c1d70f}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{revision}
+      \field{title}{Stability-Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High-Throughput Screening}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{first}
+    \endentry
+    \entry{1c}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=28f6068ba57e60c5e27fc2490a8e1ffd}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=86c6b1889f4025da917318172a7c2c4f}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=d4e8bee50f2093fbced5daaf3c41980d}{%
+           family={E},
+           familyi={E\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
+           family={{\bfseries G. Zhao*}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ACS Publications}%
+      }
+      \strng{namehash}{d12d899308b972a123e8bc4389bf1064}
+      \strng{fullhash}{e0acc940f1ecb23027848edda536a89d}
+      \strng{fullhashraw}{e0acc940f1ecb23027848edda536a89d}
+      \strng{bibnamehash}{e0acc940f1ecb23027848edda536a89d}
+      \strng{authorbibnamehash}{e0acc940f1ecb23027848edda536a89d}
+      \strng{authornamehash}{d12d899308b972a123e8bc4389bf1064}
+      \strng{authorfullhash}{e0acc940f1ecb23027848edda536a89d}
+      \strng{authorfullhashraw}{e0acc940f1ecb23027848edda536a89d}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACS ES\&T Water}
+      \field{title}{Beyond Disappearance: Heterojunction AOPs and the Hidden Carbon Fate in Water Systems}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{corresponding}
+    \endentry
+    \entry{11a}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=01857aa236d9261867a4ccbd55bd157a}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=733d251c546dce5ebef78df5901f6257}{%
+           family={Rahimzadeh},
+           familyi={R\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=6b0bcf54c979a42a9009f5ed8ef2d688}{%
+           family={P},
+           familyi={P\bibinitperiod},
+           given={T.\bibnamedelimi M.},
+           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=a35bfe6cf13e6d9382d63a644f66b746}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Y.\bibnamedelimi G.},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=1e9f9d5a2167628ff37c4806d92986d0}{%
+           family={Moosavi},
+           familyi={M\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b9572cc684ce00d39d6b49f1c7050269}
+      \strng{fullhash}{5ee3451811829a17b81f45c0eb78cb5a}
+      \strng{fullhashraw}{5ee3451811829a17b81f45c0eb78cb5a}
+      \strng{bibnamehash}{5ee3451811829a17b81f45c0eb78cb5a}
+      \strng{authorbibnamehash}{5ee3451811829a17b81f45c0eb78cb5a}
+      \strng{authornamehash}{b9572cc684ce00d39d6b49f1c7050269}
+      \strng{authorfullhash}{5ee3451811829a17b81f45c0eb78cb5a}
+      \strng{authorfullhashraw}{5ee3451811829a17b81f45c0eb78cb5a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under submittion}
+      \field{title}{{Scalable Quantum Refinement of Metal-Organic Frameworks with Machine Learning Interatomic Potentials}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
+    \entry{10a}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=57545d2c65ec67d28c911c810a6d52f3}{%
+           family={Ju},
+           familyi={J\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=ff38b98d2dc65002f66d028a85b9d58d}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa199f1d8aa76dfebf694052210f4b0a}
+      \strng{fullhash}{0aca0c6f1aade1004673249950bf14d7}
+      \strng{fullhashraw}{0aca0c6f1aade1004673249950bf14d7}
+      \strng{bibnamehash}{0aca0c6f1aade1004673249950bf14d7}
+      \strng{authorbibnamehash}{0aca0c6f1aade1004673249950bf14d7}
+      \strng{authornamehash}{fa199f1d8aa76dfebf694052210f4b0a}
+      \strng{authorfullhash}{0aca0c6f1aade1004673249950bf14d7}
+      \strng{authorfullhashraw}{0aca0c6f1aade1004673249950bf14d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{EICARS 2026, IEEE}
+      \field{title}{{An LLM-Driven Intelligent Agent for Adaptive Data Preparation with Strategy Memor}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
+    \entry{5c}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{18}{}{%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=c911542ec7848301806a29e06086a1ef}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=4502ea5dcc2b2cf1ac11fe01b5f68826}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=116c6708c3bcef167f2151bf1ddd8380}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=f1410e7406846dd24b0cefc8b5978dc5}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=13414502df57d59c82c59a065c752294}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=7b9de07cde4d266e9a66d2370c16cd71}{%
+           family={Deng},
+           familyi={D\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=a6e5485d9a4cc26214ca6a85b6730dea}{%
+           family={Peng},
+           familyi={P\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=55a420c82a1acebe6511a8e8b72a1e92}{%
+           family={Timofte},
+           familyi={T\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=29f460cdcd9e04cc29ed3272a0114e87}{%
+           family={Peng},
+           familyi={P\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=5db8f29a8121e7cb1fd16dd6512e5194}{%
+           family={Wen},
+           familyi={W\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=e4829c2b1031e349e31cc560ede5eafe}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=47fa1cfa42f039e59f4e014c1941c712}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=ff38b98d2dc65002f66d028a85b9d58d}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=bd478291134e5efdbf172615f331fec0}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e313f35522a5fbabdce43b506313ccb3}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
+           family={{\bfseries G. Zhao*}},
+           familyi={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{fullhash}{ccda9dc42d4eca929343785fa88dacae}
+      \strng{fullhashraw}{ccda9dc42d4eca929343785fa88dacae}
+      \strng{bibnamehash}{ccda9dc42d4eca929343785fa88dacae}
+      \strng{authorbibnamehash}{ccda9dc42d4eca929343785fa88dacae}
+      \strng{authornamehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{authorfullhash}{ccda9dc42d4eca929343785fa88dacae}
+      \strng{authorfullhashraw}{ccda9dc42d4eca929343785fa88dacae}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{Tools Efficient Bench}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{corresponding}
+    \endentry
+    \entry{2c}{article}{}{}
+      \name{author}{13}{}{%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=116c6708c3bcef167f2151bf1ddd8380}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=bbd76d99dff4497fda6976a4f0146e4f}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=6ecc148308cd41b7f53c97ff85d74533}{%
+           family={Cao*},
+           familyi={C\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=4d8ba94b32a13821e62339d179a1ab1f}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=b57026bfe315ef473788bb051918d68a}{%
+           family={Peng},
+           familyi={P\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=28f6068ba57e60c5e27fc2490a8e1ffd}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=ff38b98d2dc65002f66d028a85b9d58d}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=fc24beabe010b502f3ab84cb6af6ee75}{%
+           family={Ming},
+           familyi={M\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=ccf87731e812c2775e6cdb36ce249710}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=b821508c3cd563bf976ea2fb3de03141}{%
+           family={Li*},
+           familyi={L\bibinitperiod},
+           given={X.-Y.},
+           giveni={X\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
+           family={{\bfseries G. Zhao*}},
+           familyi={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{fullhash}{62743499a51e95624e16f882ef59c239}
+      \strng{fullhashraw}{62743499a51e95624e16f882ef59c239}
+      \strng{bibnamehash}{62743499a51e95624e16f882ef59c239}
+      \strng{authorbibnamehash}{62743499a51e95624e16f882ef59c239}
+      \strng{authornamehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{authorfullhash}{62743499a51e95624e16f882ef59c239}
+      \strng{authorfullhashraw}{62743499a51e95624e16f882ef59c239}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{{AI}-Accelerated Computational Screening of Metal--Organic Frameworks: Data, Models, and Agents}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{corresponding}
+    \endentry
+    \entry{3c}{article}{}{}
+      \name{author}{10}{}{%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=116c6708c3bcef167f2151bf1ddd8380}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=e9d0465d64c04442a957123f9d8eb92a}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=a6e5485d9a4cc26214ca6a85b6730dea}{%
+           family={Peng},
+           familyi={P\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=4d8ba94b32a13821e62339d179a1ab1f}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=34b9df67d088662718e0026a5d05ae67}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={C},
+           giveni={C\bibinitperiod}}}%
+        {{hash=d32559a5fc6b9c48ad950f89259bc465}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=fc56c3d085d8042379a2aaa9f0f3e53c}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
+           family={{\bfseries G. Zhao*}},
+           familyi={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{fullhash}{94e2890f8ca31dcbf6640edd0c582b26}
+      \strng{fullhashraw}{94e2890f8ca31dcbf6640edd0c582b26}
+      \strng{bibnamehash}{94e2890f8ca31dcbf6640edd0c582b26}
+      \strng{authorbibnamehash}{94e2890f8ca31dcbf6640edd0c582b26}
+      \strng{authornamehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{authorfullhash}{94e2890f8ca31dcbf6640edd0c582b26}
+      \strng{authorfullhashraw}{94e2890f8ca31dcbf6640edd0c582b26}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{MOF-Sleuth: Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{corresponding}
+    \endentry
+    \entry{9a}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=2b14a241bf05687550c247be7a8a6946}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={YM.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=865de0ad624b442a018417bf6b85083e}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=2e8d31b49f9c3afff550a6a19b805a50}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={X.\bibnamedelimi Y.},
+           giveni={X\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+        {{hash=bbe869383a7d3458b82c516a21e4482c}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=5ab2c613a11973bf5908baa51dde7284}{%
+           family={Ou},
+           familyi={O\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{2e3e12730ea1cef34cbfcabb9b3d5230}
+      \strng{fullhash}{eb1a9a3265ac451be12f442f10f5aa5a}
+      \strng{fullhashraw}{eb1a9a3265ac451be12f442f10f5aa5a}
+      \strng{bibnamehash}{eb1a9a3265ac451be12f442f10f5aa5a}
+      \strng{authorbibnamehash}{eb1a9a3265ac451be12f442f10f5aa5a}
+      \strng{authornamehash}{2e3e12730ea1cef34cbfcabb9b3d5230}
+      \strng{authorfullhash}{eb1a9a3265ac451be12f442f10f5aa5a}
+      \strng{authorfullhashraw}{eb1a9a3265ac451be12f442f10f5aa5a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Hydrogen Energy}
+      \field{title}{{Literature-mining-guided design of lithium-functionalized polar penta-BCN nanosheets for reversible hydrogen storage}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
+    \entry{6a}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=5ffb5aba0d9858b862639d446d48f8eb}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=6fe74c66f488856aafbdbde45ae5fc0d}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Li-Chiang},
+           giveni={L\bibinithyphendelim C\bibinitperiod}}}%
+        {{hash=df782f12d722b96f1d4a6e5547dfbcb4}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yongchul\bibnamedelima G},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{0effc2245a9f081ee2b2aa49f28ce2c4}
+      \strng{fullhash}{b0dad54692bca2883fd31914b998edf9}
+      \strng{fullhashraw}{b0dad54692bca2883fd31914b998edf9}
+      \strng{bibnamehash}{b0dad54692bca2883fd31914b998edf9}
+      \strng{authorbibnamehash}{b0dad54692bca2883fd31914b998edf9}
+      \strng{authornamehash}{0effc2245a9f081ee2b2aa49f28ce2c4}
+      \strng{authorfullhash}{b0dad54692bca2883fd31914b998edf9}
+      \strng{authorfullhashraw}{b0dad54692bca2883fd31914b998edf9}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Langmuir}
+      \field{number}{44}
+      \field{title}{{A Master Isotherm Model Approach to Quantify Defects in UiO-66 from Nitrogen Adsorption Isotherms}}
+      \field{volume}{41}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{29851\bibrangedash 29858}
+      \range{pages}{8}
+      \keyw{coauthor}
+    \endentry
+    \entry{6b}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=cfceb0c21c5dfd224d95bc0c6610d9ce}{%
+           family={Brabson},
+           familyi={B\bibinitperiod},
+           given={Logan\bibnamedelima M},
+           giveni={L\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=b806a542a2ada97e17c8baa79bf44d3e}{%
+           family={Chheda},
+           familyi={C\bibinitperiod},
+           given={Saumil},
+           giveni={S\bibinitperiod}}}%
+        {{hash=120c4b4a35bfd83a91b40f0fff424ad7}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Ju},
+           giveni={J\bibinitperiod}}}%
+        {{hash=2e9a5d73a2983c868d8a4624497704c9}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Haewon},
+           giveni={H\bibinitperiod}}}%
+        {{hash=f7c2b260a3f4473a416ad77a4bdca493}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Kunhuan},
+           giveni={K\bibinitperiod}}}%
+        {{hash=9d78975b850682bf2044b79d704eb0bf}{%
+           family={Mochida},
+           familyi={M\bibinitperiod},
+           given={Kenji},
+           giveni={K\bibinitperiod}}}%
+        {{hash=593023a918de28f9a907be0776e2d36a}{%
+           family={Pham},
+           familyi={P\bibinitperiod},
+           given={Thang\bibnamedelima D},
+           giveni={T\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=9454b96551ae83d5d38073edb623eb9e}{%
+           family={Terrones},
+           familyi={T\bibinitperiod},
+           given={Gianmarco\bibnamedelima G},
+           giveni={G\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=b26d842f3c6a1df957c6bc113c27414a}{%
+           family={Yoon},
+           familyi={Y\bibinitperiod},
+           given={Sunghyun},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{fullhash}{239ab0ad7efd0728137631e982d5e1cd}
+      \strng{fullhashraw}{239ab0ad7efd0728137631e982d5e1cd}
+      \strng{bibnamehash}{239ab0ad7efd0728137631e982d5e1cd}
+      \strng{authorbibnamehash}{239ab0ad7efd0728137631e982d5e1cd}
+      \strng{authornamehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{authorfullhash}{239ab0ad7efd0728137631e982d5e1cd}
+      \strng{authorfullhashraw}{239ab0ad7efd0728137631e982d5e1cd}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Matter}
+      \field{number}{6}
+      \field{title}{{CoRE MOF DB: A Curated Experimental Metal--Organic Framework Database with Machine--Learned Properties for Integrated Material--Process Screening}}
+      \field{volume}{8}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{first}
+    \endentry
+    \entry{7b}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=bae8ca43707b2a3c29e4e34ab08025e6}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Pengyu},
+           giveni={P\bibinitperiod}}}%
+        {{hash=df782f12d722b96f1d4a6e5547dfbcb4}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yongchul\bibnamedelima G},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{fullhash}{a4e81dc0ebfb25eea580af599f79e511}
+      \strng{fullhashraw}{a4e81dc0ebfb25eea580af599f79e511}
+      \strng{bibnamehash}{a4e81dc0ebfb25eea580af599f79e511}
+      \strng{authorbibnamehash}{a4e81dc0ebfb25eea580af599f79e511}
+      \strng{authornamehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{authorfullhash}{a4e81dc0ebfb25eea580af599f79e511}
+      \strng{authorfullhashraw}{a4e81dc0ebfb25eea580af599f79e511}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the American Chemical Society}
+      \field{number}{37}
+      \field{title}{{MOFClassifier: A Machine Learning Approach for Validating Computation-Ready Metal--Organic Frameworks}}
+      \field{volume}{147}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{33343\bibrangedash 33349}
+      \range{pages}{7}
+      \keyw{first}
+    \endentry
+    \entry{7a}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=b26d842f3c6a1df957c6bc113c27414a}{%
+           family={Yoon},
+           familyi={Y\bibinitperiod},
+           given={Sunghyun},
+           giveni={S\bibinitperiod}}}%
+        {{hash=ae235738737c7859752bd97be74e9f49}{%
+           family={Jung},
+           familyi={J\bibinitperiod},
+           given={Jaehyung},
+           giveni={J\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=3b63bdd586d7f68db7e7b7a6552488b1}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Yeji},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=aba4066ace845b82f6b209b4c3a118a4}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Ki\bibnamedelima Bong},
+           giveni={K\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=df782f12d722b96f1d4a6e5547dfbcb4}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yongchul\bibnamedelima G},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{1c92cd571c736e8556cab32f6c1cbdfa}
+      \strng{fullhash}{609d1b2dd225014b8f872b7c1965d5f5}
+      \strng{fullhashraw}{609d1b2dd225014b8f872b7c1965d5f5}
+      \strng{bibnamehash}{609d1b2dd225014b8f872b7c1965d5f5}
+      \strng{authorbibnamehash}{609d1b2dd225014b8f872b7c1965d5f5}
+      \strng{authornamehash}{1c92cd571c736e8556cab32f6c1cbdfa}
+      \strng{authorfullhash}{609d1b2dd225014b8f872b7c1965d5f5}
+      \strng{authorfullhashraw}{609d1b2dd225014b8f872b7c1965d5f5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Separation and Purification Technology}
+      \field{number}{3}
+      \field{title}{{Techno-Economic Analysis of Cu (I)--Loaded Porous Carbons for CO Separation via Pressure/Vacuum Swing Adsorption Process}}
+      \field{volume}{378}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{134786}
+      \range{pages}{1}
+      \keyw{coauthor}
+    \endentry
+    \entry{5a}{article}{}{}
+      \name{author}{10}{}{%
+        {{hash=5ffb5aba0d9858b862639d446d48f8eb}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=b26d842f3c6a1df957c6bc113c27414a}{%
+           family={Yoon},
+           familyi={Y\bibinitperiod},
+           given={Sunghyun},
+           giveni={S\bibinitperiod}}}%
+        {{hash=f6f8f2bda57174e70b9223704a84e855}{%
+           family={Habibi},
+           familyi={H\bibinitperiod},
+           given={Parsa},
+           giveni={P\bibinitperiod}}}%
+        {{hash=85da6909c068a621f200576f6fa9672c}{%
+           family={Hong},
+           familyi={H\bibinitperiod},
+           given={Chang\bibnamedelima Seop},
+           giveni={C\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=909427ba15a05b64bbb661ae6ebde980}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Song},
+           giveni={S\bibinitperiod}}}%
+        {{hash=548f3d7e6f918a7be951d45539767ad2}{%
+           family={Moultos},
+           familyi={M\bibinitperiod},
+           given={Othonas\bibnamedelima A},
+           giveni={O\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=25b0229e9b6b3fc97ec4e07509eae5dc}{%
+           family={Dey},
+           familyi={D\bibinitperiod},
+           given={Poulumi},
+           giveni={P\bibinitperiod}}}%
+        {{hash=387262218b1ba5bce048261dfef9547e}{%
+           family={Vlugt},
+           familyi={V\bibinitperiod},
+           given={Thijs\bibnamedelima JH},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=df782f12d722b96f1d4a6e5547dfbcb4}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yongchul\bibnamedelima G},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{0effc2245a9f081ee2b2aa49f28ce2c4}
+      \strng{fullhash}{b13827a35d21493e0c1d9531a41b23ce}
+      \strng{fullhashraw}{b13827a35d21493e0c1d9531a41b23ce}
+      \strng{bibnamehash}{b13827a35d21493e0c1d9531a41b23ce}
+      \strng{authorbibnamehash}{b13827a35d21493e0c1d9531a41b23ce}
+      \strng{authornamehash}{0effc2245a9f081ee2b2aa49f28ce2c4}
+      \strng{authorfullhash}{b13827a35d21493e0c1d9531a41b23ce}
+      \strng{authorfullhashraw}{b13827a35d21493e0c1d9531a41b23ce}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACS applied materials \& interfaces}
+      \field{number}{45}
+      \field{title}{{Computational Exploration of Adsorption--Based Hydrogen Storage in Mg-Alkoxide Functionalized Covalent--Organic Frameworks (COFs): Force--Field and Machine Learning Models}}
+      \field{volume}{16}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{61995\bibrangedash 62009}
+      \range{pages}{15}
+      \keyw{coauthor}
+    \endentry
+    \entry{4a}{patent}{}{}
+      \name{author}{3}{}{%
+        {{hash=4440ab3bd1b0a750a51a5ba2d293f693}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Young\bibnamedelima Chul},
+           giveni={Y\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=2e0de4d8c5b4668ba2ea3e67ecd0666f}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Chang\bibnamedelima Won},
+           giveni={C\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{8ea0ea5670037f57f6ec10f495389887}
+      \strng{fullhash}{ed8179678e57714230c5c66b7e0dd59c}
+      \strng{fullhashraw}{ed8179678e57714230c5c66b7e0dd59c}
+      \strng{bibnamehash}{ed8179678e57714230c5c66b7e0dd59c}
+      \strng{authorbibnamehash}{ed8179678e57714230c5c66b7e0dd59c}
+      \strng{authornamehash}{8ea0ea5670037f57f6ec10f495389887}
+      \strng{authorfullhash}{ed8179678e57714230c5c66b7e0dd59c}
+      \strng{authorfullhashraw}{ed8179678e57714230c5c66b7e0dd59c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Patent}
+      \field{number}{10-2023-0061292}
+      \field{title}{{Global Warming Potential (GWP) Prediction Apparatus based on Computational Chemistry and Machine Learning}}
+      \field{year}{2024}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
+    \entry{5b}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=df782f12d722b96f1d4a6e5547dfbcb4}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yongchul\bibnamedelima G},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d06d1b460aed962da25baa8cfa44d87a}
+      \strng{fullhash}{d06d1b460aed962da25baa8cfa44d87a}
+      \strng{fullhashraw}{d06d1b460aed962da25baa8cfa44d87a}
+      \strng{bibnamehash}{d06d1b460aed962da25baa8cfa44d87a}
+      \strng{authorbibnamehash}{d06d1b460aed962da25baa8cfa44d87a}
+      \strng{authornamehash}{d06d1b460aed962da25baa8cfa44d87a}
+      \strng{authorfullhash}{d06d1b460aed962da25baa8cfa44d87a}
+      \strng{authorfullhashraw}{d06d1b460aed962da25baa8cfa44d87a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Chemical Theory and Computation}
+      \field{number}{12}
+      \field{title}{{PACMAN: a Robust Partial Atomic Charge Predicter for Nanoporous Materials Based on Crystal Graph Convolution Networks}}
+      \field{volume}{20}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{5368\bibrangedash 5380}
+      \range{pages}{13}
+      \keyw{first}
+    \endentry
+    \entry{4b}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=2e9a5d73a2983c868d8a4624497704c9}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Haewon},
+           giveni={H\bibinitperiod}}}%
+        {{hash=4e531337a039336adc64ba2cf52dfcf0}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Changwon},
+           giveni={C\bibinitperiod}}}%
+        {{hash=df782f12d722b96f1d4a6e5547dfbcb4}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yongchul\bibnamedelima G},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{fullhash}{0b8e95195a6ad0424a4961c2a9375a8f}
+      \strng{fullhashraw}{0b8e95195a6ad0424a4961c2a9375a8f}
+      \strng{bibnamehash}{0b8e95195a6ad0424a4961c2a9375a8f}
+      \strng{authorbibnamehash}{0b8e95195a6ad0424a4961c2a9375a8f}
+      \strng{authornamehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{authorfullhash}{0b8e95195a6ad0424a4961c2a9375a8f}
+      \strng{authorfullhashraw}{0b8e95195a6ad0424a4961c2a9375a8f}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Physical Chemistry A}
+      \field{number}{12}
+      \field{title}{{Leveraging Machine Learning to Predict the Atmospheric Lifetime and the Global Warming Potential of SF$_6$ Replacement Gases}}
+      \field{volume}{128}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{2399\bibrangedash 2408}
+      \range{pages}{10}
+      \keyw{first}
+    \endentry
+    \entry{3b}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=5ffb5aba0d9858b862639d446d48f8eb}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=df782f12d722b96f1d4a6e5547dfbcb4}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yongchul\bibnamedelima G},
+           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{fullhash}{bbad1b4b7505740d168f12909cf5b5d5}
+      \strng{fullhashraw}{bbad1b4b7505740d168f12909cf5b5d5}
+      \strng{bibnamehash}{bbad1b4b7505740d168f12909cf5b5d5}
+      \strng{authorbibnamehash}{bbad1b4b7505740d168f12909cf5b5d5}
+      \strng{authornamehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{authorfullhash}{bbad1b4b7505740d168f12909cf5b5d5}
+      \strng{authorfullhashraw}{bbad1b4b7505740d168f12909cf5b5d5}
+      \field{extraname}{5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Industrial \& Engineering Chemistry Research}
+      \field{number}{37}
+      \field{title}{{High-Throughput, Multiscale Computational Screening of Metal--Organic Frameworks for Xe/Kr Separation with Machine--Learned Parameters}}
+      \field{volume}{62}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{15176\bibrangedash 15189}
+      \range{pages}{14}
+      \keyw{first}
+    \endentry
+    \entry{3a}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=e811f5a3c4a561662eda877013f45c44}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Seungwan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=de7bfbcace772430745dce40cb86e123}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Seonghwan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=5f1217d5c90b7b925924480d062fc3a0}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Dongwook},
+           giveni={D\bibinitperiod}}}%
+        {{hash=632623885c3d9c866a2472d491e2f928}{%
+           family={Seong},
+           familyi={S\bibinitperiod},
+           given={Junmo},
+           giveni={J\bibinitperiod}}}%
+        {{hash=56586f0f9df74b79023b18d5a71bb8e4}{%
+           family={Sharma},
+           familyi={S\bibinitperiod},
+           given={Amitosh},
+           giveni={A\bibinitperiod}}}%
+        {{hash=99c55ce3f2dd262186970fec953676c3}{%
+           family={Lim},
+           familyi={L\bibinitperiod},
+           given={Jaewoong},
+           giveni={J\bibinitperiod}}}%
+        {{hash=22569d552fea68c04206dc83dfdc91bb}{%
+           family={Jeong},
+           familyi={J\bibinitperiod},
+           given={Seok},
+           giveni={S\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=5ffb5aba0d9858b862639d446d48f8eb}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=a41e627418e50dbd4c5a5703d02badf9}{%
+           family={Baek},
+           familyi={B\bibinitperiod},
+           given={Seung\bibnamedelima Bin},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{8532bedda8234ccef0a826bfa1370884}
+      \strng{fullhash}{c173621af714941bd693ed8476d9b845}
+      \strng{fullhashraw}{c173621af714941bd693ed8476d9b845}
+      \strng{bibnamehash}{c173621af714941bd693ed8476d9b845}
+      \strng{authorbibnamehash}{c173621af714941bd693ed8476d9b845}
+      \strng{authornamehash}{8532bedda8234ccef0a826bfa1370884}
+      \strng{authorfullhash}{c173621af714941bd693ed8476d9b845}
+      \strng{authorfullhashraw}{c173621af714941bd693ed8476d9b845}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Chemistry of Materials}
+      \field{number}{15}
+      \field{title}{{Construction of Chimeric Metal--Organic Frameworks with Symmetry-Mismatched Building Blocks}}
+      \field{volume}{35}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{5903\bibrangedash 5913}
+      \range{pages}{11}
+      \keyw{coauthor}
+    \endentry
+    \entry{2b}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=4fd91ce0c03bd67a74ee7eb8790cf5fa}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Qingrong},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=2c65dc0155fc0f151c939cd8fa10040e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xuan},
+           giveni={X\bibinitperiod}}}%
+        {{hash=4fece3f163324172bba987dcd205bd8e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Weidong},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{fullhash}{66482de3f9c0dccb59523c82b8091ef6}
+      \strng{fullhashraw}{66482de3f9c0dccb59523c82b8091ef6}
+      \strng{bibnamehash}{66482de3f9c0dccb59523c82b8091ef6}
+      \strng{authorbibnamehash}{66482de3f9c0dccb59523c82b8091ef6}
+      \strng{authornamehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{authorfullhash}{66482de3f9c0dccb59523c82b8091ef6}
+      \strng{authorfullhashraw}{66482de3f9c0dccb59523c82b8091ef6}
+      \field{extraname}{6}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Chinese Journal of Chemical Engineering}
+      \field{number}{7}
+      \field{title}{{Adsorption Equilibrium and the Effect of Honeycomb Heat Exchanging Device on Charge/Discharge Characteristic of Methane on MIL-101 (Cr) and Activated Carbon}}
+      \field{volume}{28}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{1964\bibrangedash 1972}
+      \range{pages}{9}
+      \keyw{first}
+    \endentry
+    \entry{2a}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=2c65dc0155fc0f151c939cd8fa10040e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xuan},
+           giveni={X\bibinitperiod}}}%
+        {{hash=4fd91ce0c03bd67a74ee7eb8790cf5fa}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Qingrong},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=4fece3f163324172bba987dcd205bd8e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Weidong},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{595cb6e20f94392a0e78fbfd3f2e42bc}
+      \strng{fullhash}{5934efbf203526bc9544670d88f8cc13}
+      \strng{fullhashraw}{5934efbf203526bc9544670d88f8cc13}
+      \strng{bibnamehash}{5934efbf203526bc9544670d88f8cc13}
+      \strng{authorbibnamehash}{5934efbf203526bc9544670d88f8cc13}
+      \strng{authornamehash}{595cb6e20f94392a0e78fbfd3f2e42bc}
+      \strng{authorfullhash}{5934efbf203526bc9544670d88f8cc13}
+      \strng{authorfullhashraw}{5934efbf203526bc9544670d88f8cc13}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cryogenics}
+      \field{title}{{Adsorption Equilibrium and Charge/Discharge Characteristics of Hydrogen on MOFs}}
+      \field{volume}{112}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{103121}
+      \range{pages}{1}
+      \keyw{coauthor}
+    \endentry
+    \entry{1a}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=2c65dc0155fc0f151c939cd8fa10040e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xuan},
+           giveni={X\bibinitperiod}}}%
+        {{hash=4fd91ce0c03bd67a74ee7eb8790cf5fa}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Qingrong},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=4fece3f163324172bba987dcd205bd8e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Weidong},
+           giveni={W\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{595cb6e20f94392a0e78fbfd3f2e42bc}
+      \strng{fullhash}{c661ff832bcc2719974851efb0afedec}
+      \strng{fullhashraw}{c661ff832bcc2719974851efb0afedec}
+      \strng{bibnamehash}{c661ff832bcc2719974851efb0afedec}
+      \strng{authorbibnamehash}{c661ff832bcc2719974851efb0afedec}
+      \strng{authornamehash}{595cb6e20f94392a0e78fbfd3f2e42bc}
+      \strng{authorfullhash}{c661ff832bcc2719974851efb0afedec}
+      \strng{authorfullhashraw}{c661ff832bcc2719974851efb0afedec}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ship Science and Technology}
+      \field{number}{6}
+      \field{title}{{Study of Adsorption of Ship's Bilge Oily Water on Expanded Graphite/Activated Carbon Composite Adsorbents}}
+      \field{volume}{42}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{105\bibrangedash 109}
+      \range{pages}{5}
+      \keyw{coauthor}
+    \endentry
+    \entry{1b}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=4fd91ce0c03bd67a74ee7eb8790cf5fa}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Qingrong},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=4fece3f163324172bba987dcd205bd8e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Weidong},
+           giveni={W\bibinitperiod}}}%
+        {{hash=2c65dc0155fc0f151c939cd8fa10040e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xuan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{fullhash}{01402245116248980339bcb50b92340a}
+      \strng{fullhashraw}{01402245116248980339bcb50b92340a}
+      \strng{bibnamehash}{01402245116248980339bcb50b92340a}
+      \strng{authorbibnamehash}{01402245116248980339bcb50b92340a}
+      \strng{authornamehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
+      \strng{authorfullhash}{01402245116248980339bcb50b92340a}
+      \strng{authorfullhashraw}{01402245116248980339bcb50b92340a}
+      \field{extraname}{7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fuel Chemistry and Technology}
+      \field{title}{{Adsorption Equilibrium and Charge/Discharge Characteristics of Methane on MIL-101}}
+      \field{volume}{47}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{1529\bibrangedash 1936}
+      \range{pages}{408}
+      \keyw{first}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
