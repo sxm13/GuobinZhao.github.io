@@ -19,6 +19,42 @@
 
 \refsection{0}
   \datalist[entry]{ydnt/global//global/global/global}
+    \entry{11a}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
+           family={\dots},
+           familyi={\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
+           family={\dots},
+           familyi={\bibinitperiod}}}%
+        {{hash=1e9f9d5a2167628ff37c4806d92986d0}{%
+           family={Moosavi},
+           familyi={M\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
+      \strng{fullhash}{2cb1a110c4dc708bdf1a6f4cdebeffd3}
+      \strng{fullhashraw}{2cb1a110c4dc708bdf1a6f4cdebeffd3}
+      \strng{bibnamehash}{2cb1a110c4dc708bdf1a6f4cdebeffd3}
+      \strng{authorbibnamehash}{2cb1a110c4dc708bdf1a6f4cdebeffd3}
+      \strng{authornamehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
+      \strng{authorfullhash}{2cb1a110c4dc708bdf1a6f4cdebeffd3}
+      \strng{authorfullhashraw}{2cb1a110c4dc708bdf1a6f4cdebeffd3}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{{\dots}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
     \entry{12a}{article}{}{}
       \name{author}{5}{}{%
         {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
@@ -49,6 +85,7 @@
       \strng{authornamehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
       \strng{authorfullhash}{dfeaa2b7513d0d6e3ae295700d34a1f2}
       \strng{authorfullhashraw}{dfeaa2b7513d0d6e3ae295700d34a1f2}
+      \field{extraname}{2}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
@@ -135,6 +172,56 @@
       \endverb
       \keyw{corresponding}
     \endentry
+    \entry{toolwear2026}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=ff38b98d2dc65002f66d028a85b9d58d}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=4ff2cf596fae31be45b48afb14696bd0}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=8dc1260754633bdd179b0a7841896055}{%
+           family={{\bfseries G. Zhao}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=2a2452bd0cc9c48a0178ef0c091f9456}{%
+           family={Tian},
+           familyi={T\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=caed37e5312ee6b23b46854d6510cfc6}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{285643e98622aae7df83abdb517b753d}
+      \strng{fullhash}{ba140366296ffec98bf5a539044fcb9e}
+      \strng{fullhashraw}{ba140366296ffec98bf5a539044fcb9e}
+      \strng{bibnamehash}{ba140366296ffec98bf5a539044fcb9e}
+      \strng{authorbibnamehash}{ba140366296ffec98bf5a539044fcb9e}
+      \strng{authornamehash}{285643e98622aae7df83abdb517b753d}
+      \strng{authorfullhash}{ba140366296ffec98bf5a539044fcb9e}
+      \strng{authorfullhashraw}{ba140366296ffec98bf5a539044fcb9e}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2611.34270}
+      \field{title}{{LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{coauthor}
+    \endentry
     \entry{8a}{article}{}{}
       \name{author}{8}{}{%
         {{hash=ff38b98d2dc65002f66d028a85b9d58d}{%
@@ -184,7 +271,7 @@
       \strng{authornamehash}{285643e98622aae7df83abdb517b753d}
       \strng{authorfullhash}{2576bb182b4830f13a7dd711b04537db}
       \strng{authorfullhashraw}{2576bb182b4830f13a7dd711b04537db}
-      \field{extraname}{2}
+      \field{extraname}{3}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
@@ -240,6 +327,9 @@
            given={X.\bibnamedelimi Y.},
            giveni={X\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
       }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
       \strng{namehash}{c2522f15aaa55ab25eb485c4ad53dd3b}
       \strng{fullhash}{9071902c3456260a50a2ee0bd9c1d70f}
       \strng{fullhashraw}{9071902c3456260a50a2ee0bd9c1d70f}
@@ -253,7 +343,7 @@
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{revision}
+      \field{journaltitle}{Advanced Functional Materials}
       \field{title}{Stability-Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High-Throughput Screening}
       \field{year}{2026}
       \true{nocite}
@@ -305,55 +395,6 @@
       \field{year}{2026}
       \true{nocite}
       \keyw{corresponding}
-    \endentry
-    \entry{11a}{article}{}{}
-      \name{author}{6}{}{%
-        {{hash=01857aa236d9261867a4ccbd55bd157a}{%
-           family={Huang},
-           familyi={H\bibinitperiod},
-           given={J.},
-           giveni={J\bibinitperiod}}}%
-        {{hash=733d251c546dce5ebef78df5901f6257}{%
-           family={Rahimzadeh},
-           familyi={R\bibinitperiod},
-           given={A.},
-           giveni={A\bibinitperiod}}}%
-        {{hash=6b0bcf54c979a42a9009f5ed8ef2d688}{%
-           family={P},
-           familyi={P\bibinitperiod},
-           given={T.\bibnamedelimi M.},
-           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
-        {{hash=8dc1260754633bdd179b0a7841896055}{%
-           family={{\bfseries G. Zhao}},
-           familyi={_\bibinitperiod}}}%
-        {{hash=a35bfe6cf13e6d9382d63a644f66b746}{%
-           family={Chung},
-           familyi={C\bibinitperiod},
-           given={Y.\bibnamedelimi G.},
-           giveni={Y\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
-        {{hash=1e9f9d5a2167628ff37c4806d92986d0}{%
-           family={Moosavi},
-           familyi={M\bibinitperiod},
-           given={S.\bibnamedelimi M.},
-           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
-      }
-      \strng{namehash}{b9572cc684ce00d39d6b49f1c7050269}
-      \strng{fullhash}{5ee3451811829a17b81f45c0eb78cb5a}
-      \strng{fullhashraw}{5ee3451811829a17b81f45c0eb78cb5a}
-      \strng{bibnamehash}{5ee3451811829a17b81f45c0eb78cb5a}
-      \strng{authorbibnamehash}{5ee3451811829a17b81f45c0eb78cb5a}
-      \strng{authornamehash}{b9572cc684ce00d39d6b49f1c7050269}
-      \strng{authorfullhash}{5ee3451811829a17b81f45c0eb78cb5a}
-      \strng{authorfullhashraw}{5ee3451811829a17b81f45c0eb78cb5a}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{under submittion}
-      \field{title}{{Scalable Quantum Refinement of Metal-Organic Frameworks with Machine Learning Interatomic Potentials}}
-      \field{year}{2026}
-      \true{nocite}
-      \keyw{coauthor}
     \endentry
     \entry{10a}{article}{}{}
       \name{author}{3}{}{%
@@ -734,7 +775,7 @@
       \strng{authornamehash}{0effc2245a9f081ee2b2aa49f28ce2c4}
       \strng{authorfullhash}{b0dad54692bca2883fd31914b998edf9}
       \strng{authorfullhashraw}{b0dad54692bca2883fd31914b998edf9}
-      \field{extraname}{3}
+      \field{extraname}{4}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
@@ -974,7 +1015,7 @@
       \strng{authornamehash}{0effc2245a9f081ee2b2aa49f28ce2c4}
       \strng{authorfullhash}{b13827a35d21493e0c1d9531a41b23ce}
       \strng{authorfullhashraw}{b13827a35d21493e0c1d9531a41b23ce}
-      \field{extraname}{4}
+      \field{extraname}{5}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
