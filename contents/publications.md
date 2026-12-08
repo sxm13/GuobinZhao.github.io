@@ -1,8 +1,8 @@
-- (30) ..., <strong style="color: purple;">G. Zhao*</strong>, ... (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+- (30) ..., Y. Li*, <strong style="color: purple;">G. Zhao*</strong>, X. Xu* (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
 
 - (29) ..., <strong style="color: purple;">G. Zhao</strong>, ..., S. M. Moosavi (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
 
-- (28) Y. Liu, Y. Tan, Z. Liu, Z. Yang, H. Feng, W. Zhang, Z. Deng, K. Peng, R. Timofte, Y. Li, Z. Peng, D. Wen, J. Zheng, R. Liu, Y. Chen, M. Wu, W. Guo, <strong style="color: purple;">G. Zhao*</strong>, Z. Ma, W. Kong, R. Zhang, H. Sun, J. Meng, Q. Lyu, S. Zhang, X. Xi, P. Fu, J. B. Hong, Y. Liu, J. Luan, Y. Li, T. Qian, X. Qi, C. Zhang, B. Poczos, L. E. Li (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+- (28) Y. Liu, Y. Tan, Z. Liu, Z. Yang, Z. Deng, H. Feng, W. Zhang, K. Peng, R. Timofte, Y. Li, Z. Peng, D. Wen, J. Zheng, R. Liu, Y. Chen, <strong style="color: purple;">G. Zhao*</strong>, M. Wu, W. Guo, Z. Ma*, W. Kong, R. Zhang, H. Sun, J. Meng, Q. Lyu, Y. Li, T. Qian, X. Qi, C. Zhang, X. Xi, S. Zhang, P. Fu*, J. B. Hong, Y. Liu, J. Luan, B. Poczos, L. E. Li (<strong style="color: gold;">2026</strong>). Beyond Task Success: A Tool-Use Agent Efficiency Benchmark. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2611.38972)
 
 - (27) ..., <strong style="color: purple;">G. Zhao</strong>, X.-Y. Li, ..., X. Duan (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
 

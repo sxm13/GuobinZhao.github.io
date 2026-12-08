@@ -1,0 +1,12 @@
+# Compile with XeLaTeX; after each build, copy the PDF to ../main.pdf automatically.
+$pdf_mode = 5;
+
+END {
+    use File::Copy qw(copy);
+    my $dir = (defined $out_dir && $out_dir ne '') ? $out_dir : '.';
+    my $src = "$dir/main.pdf";
+    my $dst = '../main.pdf';
+    if (-e $src && (!-e $dst || -M $src < -M $dst)) {
+        copy($src, $dst) and print "latexmkrc: copied $src -> $dst\n";
+    }
+}

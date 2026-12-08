@@ -97,25 +97,32 @@
       \keyw{coauthor}
     \endentry
     \entry{6c}{article}{}{}
-      \name{author}{3}{}{%
+      \name{author}{4}{}{%
         {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
            family={\dots},
            familyi={\bibinitperiod}}}%
+        {{hash=bcc9af58f114a2af5fd3095943724833}{%
+           family={Li*},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
         {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
            family={{\bfseries G. Zhao*}},
            familyi={_\bibinitperiod}}}%
-        {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
-           family={\dots},
-           familyi={\bibinitperiod}}}%
+        {{hash=f130b425c28a9bb8cd06e6252c5213b4}{%
+           family={Xu*},
+           familyi={X\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
       }
       \strng{namehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
-      \strng{fullhash}{1e9e22df65d18007f075da3b83714ff6}
-      \strng{fullhashraw}{1e9e22df65d18007f075da3b83714ff6}
-      \strng{bibnamehash}{1e9e22df65d18007f075da3b83714ff6}
-      \strng{authorbibnamehash}{1e9e22df65d18007f075da3b83714ff6}
+      \strng{fullhash}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
+      \strng{fullhashraw}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
+      \strng{bibnamehash}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
+      \strng{authorbibnamehash}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
       \strng{authornamehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
-      \strng{authorfullhash}{1e9e22df65d18007f075da3b83714ff6}
-      \strng{authorfullhashraw}{1e9e22df65d18007f075da3b83714ff6}
+      \strng{authorfullhash}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
+      \strng{authorfullhashraw}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
       \field{extraname}{3}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -462,9 +469,7 @@
       \keyw{coauthor}
     \endentry
     \entry{5c}{article}{}{}
-      \true{moreauthor}
-      \true{morelabelname}
-      \name{author}{18}{}{%
+      \name{author}{36}{}{%
         {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
            family={Liu},
            familyi={L\bibinitperiod},
@@ -485,6 +490,11 @@
            familyi={Y\bibinitperiod},
            given={Z.},
            giveni={Z\bibinitperiod}}}%
+        {{hash=7b9de07cde4d266e9a66d2370c16cd71}{%
+           family={Deng},
+           familyi={D\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
         {{hash=f1410e7406846dd24b0cefc8b5978dc5}{%
            family={Feng},
            familyi={F\bibinitperiod},
@@ -495,11 +505,6 @@
            familyi={Z\bibinitperiod},
            given={W.},
            giveni={W\bibinitperiod}}}%
-        {{hash=7b9de07cde4d266e9a66d2370c16cd71}{%
-           family={Deng},
-           familyi={D\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod}}}%
         {{hash=a6e5485d9a4cc26214ca6a85b6730dea}{%
            family={Peng},
            familyi={P\bibinitperiod},
@@ -540,6 +545,9 @@
            familyi={C\bibinitperiod},
            given={Y.},
            giveni={Y\bibinitperiod}}}%
+        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
+           family={{\bfseries G. Zhao*}},
+           familyi={_\bibinitperiod}}}%
         {{hash=bd478291134e5efdbf172615f331fec0}{%
            family={Wu},
            familyi={W\bibinitperiod},
@@ -550,27 +558,120 @@
            familyi={G\bibinitperiod},
            given={W.},
            giveni={W\bibinitperiod}}}%
-        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
-           family={{\bfseries G. Zhao*}},
-           familyi={_\bibinitperiod}}}%
+        {{hash=bbe8d6a815af26a11baf5dcd251fa1b9}{%
+           family={Ma*},
+           familyi={M\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=eb549fefb7243bf4774f9f48a1a0826f}{%
+           family={Kong},
+           familyi={K\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=528b0708ec1bf9b1677b35261fac82bf}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=4986615fe9031edfa590ac244b5c4dec}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=4d623b9a41f55fdd1204a2500a44fedc}{%
+           family={Meng},
+           familyi={M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=1a951122c4679455299871f7b4e6f368}{%
+           family={Lyu},
+           familyi={L\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=35d20dd8d48f66689ae4eb5c05c14d45}{%
+           family={Qian},
+           familyi={Q\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=1a3f061384821ffce97b2e54a2a13fdf}{%
+           family={Qi},
+           familyi={Q\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=08835018e7f90fcf262517bf88eb4d72}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=42b4e519ac155c4bc1a974ce07b80e8a}{%
+           family={Xi},
+           familyi={X\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=24007f156eb06261431b2b25b64844f8}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=89c0ed6a50736cd8bbd9eac90cb75671}{%
+           family={Fu*},
+           familyi={F\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=4e95946e7583d86c0547b1a78970329b}{%
+           family={Hong},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=4fffb02018bbc93eaee8097f92cfacd4}{%
+           family={Luan},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=dd7e70c35cb01843a186124c5bbb37b3}{%
+           family={Poczos},
+           familyi={P\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=8d24ca3365816e1137020c6533533936}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={L.\bibnamedelimi E.},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
       }
       \strng{namehash}{0954792dbe24f33db81eda5a866f3dba}
-      \strng{fullhash}{ccda9dc42d4eca929343785fa88dacae}
-      \strng{fullhashraw}{ccda9dc42d4eca929343785fa88dacae}
-      \strng{bibnamehash}{ccda9dc42d4eca929343785fa88dacae}
-      \strng{authorbibnamehash}{ccda9dc42d4eca929343785fa88dacae}
+      \strng{fullhash}{1843d812c0c5cd0afb3e959a7c2357eb}
+      \strng{fullhashraw}{1843d812c0c5cd0afb3e959a7c2357eb}
+      \strng{bibnamehash}{1843d812c0c5cd0afb3e959a7c2357eb}
+      \strng{authorbibnamehash}{1843d812c0c5cd0afb3e959a7c2357eb}
       \strng{authornamehash}{0954792dbe24f33db81eda5a866f3dba}
-      \strng{authorfullhash}{ccda9dc42d4eca929343785fa88dacae}
-      \strng{authorfullhashraw}{ccda9dc42d4eca929343785fa88dacae}
+      \strng{authorfullhash}{1843d812c0c5cd0afb3e959a7c2357eb}
+      \strng{authorfullhashraw}{1843d812c0c5cd0afb3e959a7c2357eb}
       \field{extraname}{1}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{under review}
-      \field{title}{Tools Efficient Bench}
+      \field{title}{Beyond Task Success: A Tool-Use Agent Efficiency Benchmark}
       \field{year}{2026}
       \true{nocite}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2611.38972
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2611.38972
+      \endverb
       \keyw{corresponding}
     \endentry
     \entry{2c}{article}{}{}
