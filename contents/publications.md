@@ -16,7 +16,7 @@
             
 - (22) M. Zhu, Y. Yang, <strong style="color: purple;">G. Zhao</strong>, X. Y. Li, X. Wang, P. Ou (<strong style="color: gold;">2026</strong>). Literature-mining-guided design of lithium-functionalized polar penta-BCN nanosheets for reversible hydrogen storage. <strong>International Journal of Hydrogen Energy. </strong> [[paper]](https://doi.org/10.1016/j.ijhydene.2026.158296). 
 
-- (21) <strong style="color: purple;">G. Zhao</strong>, K. Liang and X. Y. Li (<strong style="color: gold;">2026</strong>). Stability-Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High-Throughput Screening. <strong> Advanced Functional Materials. </strong> [[Preprint]](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15006593/v1)  
+- (21) <strong style="color: purple;">G. Zhao</strong>, K. Liang and X. Y. Li (<strong style="color: gold;">2026</strong>). Stability-Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High-Throughput Screening. <strong> Advanced Functional Materials. </strong> [[Paper]](https://doi.org/10.1002/adfm.80156)  
 
 - (20) Y. Liu, Z. Yang, D. Guo, K. Peng, F. Yuan, C Cao, C. Li, Z. Ma, Y. Liu, <strong style="color: purple;">G. Zhao*</strong> (<strong style="color: gold;">2026</strong>). MOF-Sleuth: Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing. <strong> Under Review. </strong> [[Preprint]](https://doi.org/10.48550/arXiv.2607.19935)  
 
