@@ -96,7 +96,7 @@
       \true{nocite}
       \keyw{coauthor}
     \endentry
-    \entry{7c}{article}{}{}
+    \entry{8c}{article}{}{}
       \name{author}{3}{}{%
         {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
            family={\dots},
@@ -117,6 +117,37 @@
       \strng{authorfullhash}{1e9e22df65d18007f075da3b83714ff6}
       \strng{authorfullhashraw}{1e9e22df65d18007f075da3b83714ff6}
       \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{under review}
+      \field{title}{{\dots}}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{corresponding}
+    \endentry
+    \entry{7c}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
+           family={\dots},
+           familyi={\bibinitperiod}}}%
+        {{hash=7593d8e9e32281fa4c5d08acf7c3708a}{%
+           family={{\bfseries G. Zhao*}},
+           familyi={_\bibinitperiod}}}%
+        {{hash=57d1bae78c46f3f5c6699272a06b5eb6}{%
+           family={\dots},
+           familyi={\bibinitperiod}}}%
+      }
+      \strng{namehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
+      \strng{fullhash}{1e9e22df65d18007f075da3b83714ff6}
+      \strng{fullhashraw}{1e9e22df65d18007f075da3b83714ff6}
+      \strng{bibnamehash}{1e9e22df65d18007f075da3b83714ff6}
+      \strng{authorbibnamehash}{1e9e22df65d18007f075da3b83714ff6}
+      \strng{authornamehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
+      \strng{authorfullhash}{1e9e22df65d18007f075da3b83714ff6}
+      \strng{authorfullhashraw}{1e9e22df65d18007f075da3b83714ff6}
+      \field{extraname}{4}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
@@ -154,7 +185,7 @@
       \strng{authornamehash}{5d7244d6543d723084ffb6ff5ca7eb0e}
       \strng{authorfullhash}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
       \strng{authorfullhashraw}{a3b89a38a09f6fb57d31ae3b1d2e66d4}
-      \field{extraname}{4}
+      \field{extraname}{5}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
