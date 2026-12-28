@@ -37,4 +37,4 @@ sxmzhaogb@gmail.com
 - Experiment (Adsorption, Characterization)
 
 #### Journal Reviewing
-I have reviewed manuscripts for JACS Au, ACS Applied Nano Materials, Langmuir, ACS Omega, Advances in Colloid and Interface Science, Computational Materials Science, Materials Today Communications, Journal of Power Sources, and Journal of AI-Driven Materials Research.
+I have reviewed manuscripts for **JACS Au**, **ACS Applied Nano Materials**, **Langmuir**, **ACS Omega**, **Advances in Colloid and Interface Science**, **Computational Materials Science**, **Materials Today Communications**, **Journal of Power Sources**, and **Journal of AI-Driven Materials Research**.
