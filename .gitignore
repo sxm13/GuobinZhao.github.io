@@ -1,2 +1,10 @@
 *.DS_Store
 
+
+# Only encrypted outputs and build tooling belong in Git.
+/cv/*
+!/cv/build.sh
+!/cv/protect.py
+!/cv/source.zip.age
+!/cv/main.pdf
+!/cv/main_ch.pdf

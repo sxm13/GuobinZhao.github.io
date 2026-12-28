@@ -1,6 +1,11 @@
 #!/bin/bash
-# Build both CVs and refresh cv/main.pdf and cv/main_ch.pdf.
-set -e
+set -eu
 cd "$(dirname "$0")"
-(cd cv_en && latexmk -xelatex -interaction=nonstopmode main.tex)
-(cd cv_ch && latexmk -xelatex -interaction=nonstopmode main.tex)
+envdir="$(git rev-parse --absolute-git-dir)/cv-env"
+if [ ! -x "$envdir/bin/python" ]; then
+    python3 -m venv "$envdir"
+fi
+if ! "$envdir/bin/python" -c 'import pikepdf, pyrage' 2>/dev/null; then
+    "$envdir/bin/python" -m pip install pikepdf pyrage
+fi
+exec "$envdir/bin/python" protect.py "$@"
