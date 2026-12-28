@@ -5,10 +5,11 @@
   -  Github Repo: coming soon
   -  [Zenodo for DREAMS MOF Database](https://zenodo.org/records/23540448)
  
-- MOF-Sleuth (Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing):
-  -  Github Repo: coming soon
-  -  Web Server: coming soon
- 
+- **LFTM (Living for the Moment)**<br>
+  **L**ocally **f**ine-**t**uned large language model (LLM) for **m**etal–organic frameworks (MOFs).
+  - [GitHub](https://github.com/sxm13/LFTM)
+  - Zenodo (coming soon)
+
 - GTsR (A GNN Based Tool for Solvent Removal from MOF with stability check):
   -  [Github Repo](https://github.com/sxm13/GTsR)
   -  [Web Server](https://xiao-yan-li-group-nus.streamlit.app/GTsR)
