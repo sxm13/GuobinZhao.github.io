@@ -1,7 +1,7 @@
 [Development Portfolio](https://resume.github.io/?sxm13)
 
 
-- DREAMS (An LLM agent for end-to-end computational materials discovery):
+- DREAMS (Large language model agent identifies moisture-tolerant metal–organic frameworks for wet flue gas CO₂ capture):
   -  Github Repo: coming soon
   -  [Zenodo for DREAMS MOF Database](https://zenodo.org/records/23540448)
  

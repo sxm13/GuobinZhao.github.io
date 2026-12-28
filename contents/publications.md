@@ -1,32 +1,32 @@
-- (32) ..., <strong style="color: purple;">G. Zhao*</strong>, ... (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+<small>&#42; Corresponding author</small>
 
-- (31) ..., <strong style="color: purple;">G. Zhao*</strong>, ... (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+- (31) M. Lei, Y. Liu, Z. Chen, Z. Yang, <strong style="color: purple;">G. Zhao&#42;</strong>, L. Jiang, Y. Liu (<strong style="color: gold;">2026</strong>). <strong>Under Review.</strong>
 
-- (30) ..., Y. Li*, <strong style="color: purple;">G. Zhao*</strong>, X. Xu* (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+- (30) J. Guo, F. Shen, J. Huang, J. Zhou, J. Zhou, Y. Liu, Y. Li&#42;, <strong style="color: purple;">G. Zhao&#42;</strong>, X. Xu&#42; (<strong style="color: gold;">2026</strong>). <strong>Under Review.</strong>
 
-- (29) ..., <strong style="color: purple;">G. Zhao</strong>, ..., S. M. Moosavi (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+- (29) J. Huang, A. Rahimzadeh, T. M. Pruyn, <strong style="color: purple;">G. Zhao</strong>, Y. G. Chung, S. M. Moosavi&#42; (<strong style="color: gold;">2026</strong>). <strong>Under Review.</strong>
 
-- (28) Y. Liu, Y. Tan, Z. Liu, Z. Yang, Z. Deng, H. Feng, W. Zhang, K. Peng, R. Timofte, Y. Li, Z. Peng, D. Wen, J. Zheng, R. Liu, Y. Chen, <strong style="color: purple;">G. Zhao*</strong>, M. Wu, W. Guo, Z. Ma*, W. Kong, R. Zhang, H. Sun, J. Meng, Q. Lyu, Y. Li, T. Qian, X. Qi, C. Zhang, X. Xi, S. Zhang, P. Fu*, J. B. Hong, Y. Liu, J. Luan, B. Poczos, L. E. Li (<strong style="color: gold;">2026</strong>). Beyond Task Success: A Tool-Use Agent Efficiency Benchmark. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2611.38972)
+- (28) Y. Liu, Y. Tan, Z. Liu, Z. Yang, Z. Deng, H. Feng, W. Zhang, K. Peng, R. Timofte, Y. Li, Z. Peng, D. Wen, J. Zheng, R. Liu, Y. Chen, <strong style="color: purple;">G. Zhao&#42;</strong>, M. Wu, W. Guo, Z. Ma&#42;, W. Kong, R. Zhang, H. Sun, J. Meng, Q. Lyu, Y. Li, T. Qian, X. Qi, C. Zhang, X. Xi, S. Zhang, P. Fu&#42;, J. B. Hong, Y. Liu, J. Luan, B. Poczos, L. E. Li (<strong style="color: gold;">2026</strong>). Beyond Task Success: A Tool-Use Agent Efficiency Benchmark. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2611.38972)
 
-- (27) ..., <strong style="color: purple;">G. Zhao</strong>, X.-Y. Li, ..., X. Duan (<strong style="color: gold;">2026</strong>). .... <strong> Under Review. </strong>
+- (27) H. Wang, L. Yi, B. Zhou, <strong style="color: purple;">G. Zhao</strong>, G. Zhao, R. Tang, X. Yan, H. Li, H. Tian, C. Y. Zhang, C. Li, X.-Y. Li, X. Pan, Y. Huang, X. Duan&#42; (<strong style="color: gold;">2026</strong>). <strong>Under Review.</strong>
 
 - (26) Y. Chen, Y. Li, Q. Shen, <strong style="color: purple;">G. Zhao</strong>, X. Tian, L. Huang (<strong style="color: gold;">2026</strong>). LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2611.34270)
 
 - (25) Y. Chen, J. Liu, Y. Li, <strong style="color: purple;">G. Zhao</strong>, Z. Wang, C. Chen, X. Tian, L. Huang (<strong style="color: gold;">2026</strong>). A Multi-level Information Integration Framework for Physically Verifiable Fault Diagnosis of Rotating Machinery. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2607.22797)
 
-- (24) Y. Chen, L. Huang, Y. Li, Y. Liu, D. Zhao, M. Sun, C. Ju, Y. Liu, X.-Y. Li, <strong style="color: purple;">G. Zhao*</strong> (<strong style="color: gold;">2026</strong>). An LLM agent for end-to-end computational materials discovery. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2608.20434)
+- (24) Y. Chen, L. Huang, Y. Li, Y. Liu, D. Zhao, M. Sun, C. Ju, Y. Liu, X.-Y. Li, <strong style="color: purple;">G. Zhao&#42;</strong> (<strong style="color: gold;">2026</strong>). Large language model agent identifies moisture-tolerant metal–organic frameworks for wet flue gas CO₂ capture. <strong> Under Review. </strong> [[Preprint]](https://arxiv.org/abs/2608.20434)
 
-- (23) C. Ju, <strong style="color: purple;">G. Zhao</strong>, Y. Chen (<strong style="color: gold;">2026</strong>). An LLM-Driven Intelligent Agent for Adaptive Data Preparation with Strategy Memory. <strong> EICARS 2026, IEEE. </strong>[[Paper]](https://ieeexplore.ieee.org/abstract/document/11694749)          
+- (23) C. Ju, <strong style="color: purple;">G. Zhao</strong>, Y. Chen (<strong style="color: gold;">2026</strong>). An LLM-Driven Intelligent Agent for Adaptive Data Preparation with Strategy Memory. <strong> EICARS 2026, IEEE. </strong>[[Paper]](https://ieeexplore.ieee.org/abstract/document/11694749)
             
-- (22) M. Zhu, Y. Yang, <strong style="color: purple;">G. Zhao</strong>, X. Y. Li, X. Wang, P. Ou (<strong style="color: gold;">2026</strong>). Literature-mining-guided design of lithium-functionalized polar penta-BCN nanosheets for reversible hydrogen storage. <strong>International Journal of Hydrogen Energy. </strong> [[paper]](https://doi.org/10.1016/j.ijhydene.2026.158296). 
+- (22) M. Zhu, Y. Yang, <strong style="color: purple;">G. Zhao</strong>, X. Y. Li, X. Wang, P. Ou (<strong style="color: gold;">2026</strong>). Literature-mining-guided design of lithium-functionalized polar penta-BCN nanosheets for reversible hydrogen storage. <strong>International Journal of Hydrogen Energy. </strong> [[paper]](https://doi.org/10.1016/j.ijhydene.2026.158296).
 
-- (21) <strong style="color: purple;">G. Zhao</strong>, K. Liang and X. Y. Li (<strong style="color: gold;">2026</strong>). Stability-Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High-Throughput Screening. <strong> Advanced Functional Materials. </strong> [[Paper]](https://doi.org/10.1002/adfm.80156)  
+- (21) <strong style="color: purple;">G. Zhao</strong>, K. Liang and X. Y. Li (<strong style="color: gold;">2026</strong>). Stability-Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High-Throughput Screening. <strong> Advanced Functional Materials. </strong> [[Paper]](https://doi.org/10.1002/adfm.80156)
 
-- (20) Y. Liu, Z. Yang, D. Guo, K. Peng, F. Yuan, C Cao, C. Li, Z. Ma, Y. Liu, <strong style="color: purple;">G. Zhao*</strong> (<strong style="color: gold;">2026</strong>). MOF-Sleuth: Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing. <strong> Under Review. </strong> [[Preprint]](https://doi.org/10.48550/arXiv.2607.19935)  
+- (20) Y. Liu, Z. Yang, D. Guo, K. Peng, F. Yuan, C Cao, C. Li, Z. Ma, Y. Liu, <strong style="color: purple;">G. Zhao&#42;</strong> (<strong style="color: gold;">2026</strong>). MOF-Sleuth: Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing. <strong> Under Review. </strong> [[Preprint]](https://doi.org/10.48550/arXiv.2607.19935)
 
-- (19) Y. Liu, Z. Yang, K. Chen, C. Cao*, F. Yuan, H. Peng, J. Guo, Y. Chen, Z. Ming, L. Jiang, Y. Liu, X.-Y. Li*, <strong style="color: purple;">G. Zhao*</strong> (<strong style="color: gold;">2026</strong>). AI-Accelerated Computational Screening of Metal–Organic Frameworks: Data, Models, and Agents. <strong> Under Review. </strong> [[Preprint]](https://www.preprints.org/manuscript/202609.1707)
+- (19) Y. Liu, Z. Yang, K. Chen, C. Cao&#42;, F. Yuan, H. Peng, J. Guo, Y. Chen, Z. Ming, L. Jiang, Y. Liu, X.-Y. Li&#42;, <strong style="color: purple;">G. Zhao&#42;</strong> (<strong style="color: gold;">2026</strong>). AI-Accelerated Computational Screening of Metal–Organic Frameworks: Data, Models, and Agents. <strong>Microporous and Mesoporous Materials (in revision).</strong> [[Preprint]](https://www.preprints.org/manuscript/202609.1707)
                                       
-- (18) <strong style="color: purple;">G. Zhao</strong> and X. Y. Li (<strong style="color: gold;">2026</strong>). Benchmark of Crystal Descriptors for MOF by Large Language Models. <strong> Under Submission. </strong> [[Preprint]](https://arxiv.org/pdf/2608.11283)                   
+- (18) <strong style="color: purple;">G. Zhao</strong> and X. Y. Li (<strong style="color: gold;">2026</strong>). Text representation matters more than model choice for language model prediction of MOF properties. <strong> Under Submission. </strong> [[Preprint]](https://arxiv.org/pdf/2608.11283)
 
 - (17) J. Guo, X. Xu, L. E, <strong style="color: purple;">G. Zhao*</strong> and Y. Li (<strong style="color: gold;">2026</strong>). Beyond Disappearance: Heterojunction AOPs and the Hidden Carbon Fate in Water Systems. <strong> ACS ES&T Water. </strong> [[Paper]](https://doi.org/10.1021/acsestwater.5c01460)                        
                                                          
